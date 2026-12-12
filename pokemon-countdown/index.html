@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pokemon Countdown</title>
+
+<meta name="theme-color" content="#d32f2f">
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚪🔴 Pokemon Countdown</h1>
+
+    <div class="clock">
+
+        <!-- 精靈球上半部 -->
+        <div class="top-half"></div>
+
+        <!-- 精靈球下半部 -->
+        <div class="bottom-half"></div>
+
+        <!-- 中間黑線 -->
+        <div class="divider"></div>
+
+        <!-- 時鐘指針 -->
+        <div id="hour" class="hand hour"></div>
+        <div id="minute" class="hand minute"></div>
+        <div id="second" class="hand second"></div>
+
+        <!-- 中央按鈕 -->
+        <div class="center-circle"></div>
+
+    </div>
+
+    <!-- 今日寶可夢 -->
+    <img
+        id="pokemonImg"
+        src=""
+        alt="Pokemon">
+
+    <!-- 寶可夢名稱 / 編號 -->
+    <h2 id="pokemonName">
+        載入中...
+    </h2>
+
+    <!-- 倒數 -->
+    <div
+        id="countdown"
+        class="countdown">
+    </div>
+
+    <!-- 目前時間 -->
+    <div
+        id="clockTime"
+        class="time">
+    </div>
+
+    <!-- 進度條 -->
+    <div class="progress-container">
+
+        <div
+            id="progress"
+            class="progress">
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

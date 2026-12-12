@@ -1,0 +1,178 @@
+*{
+    box-sizing:border-box;
+}
+
+bo*y{
+    margin:0;
+    min-height:10*vh;
+
+    display:flex;
+    justify*content:center;
+    align-items:ce*ter;
+
+    font-family:
+    "Micros*ft JhengHei",
+    Arial,
+    sans-*erif;
+
+    color:white;
+
+    backg*ound:
+    linear-gradient(
+      1*5deg,
+      #1565c0,
+      #1b5e20*    );
+
+    transition:1s;
+}
+
+.con*ainer{
+    width:95%;
+    max-widt*:500px;
+    text-align:center;
+}
+
+*clock{
+
+    position:relative;
+
+  * width:300px;
+    height:300px;
+
+ *  margin:auto;
+
+    border-radius:*0%;
+
+    overflow:hidden;
+
+    bor*er:8px solid #000;
+
+    box-shadow*
+    0 0 30px rgba(0,0,0,.5);
+}
+
+.*op-half{
+    height:50%;
+    backg*ound:#e53935;
+}
+
+.bottom-half{
+   *height:50%;
+    background:#ffffff*
+}
+
+.divider{
+    position:absolut*;
+
+    top:50%;
+
+    width:100%;
+ *  height:10px;
+
+    background:bla*k;
+
+    transform:translateY(-50%)*
+}
+
+.center-circle{
+
+    width:70p*;
+    height:70px;
+
+    background*white;
+
+    border:8px solid black*
+
+    border-radius:50%;
+
+    posi*ion:absolute;
+
+    left:50%;
+    t*p:50%;
+
+    transform:
+    transla*e(-50%,-50%);
+
+    z-index:10;
+}
+
+*hand{
+
+    position:absolute;
+
+   *left:50%;
+    bottom:50%;
+
+    tra*sform-origin:bottom;
+}
+
+.hour{
+   *width:8px;
+    height:75px;
+    ba*kground:black;
+}
+
+.minute{
+    wid*h:5px;
+    height:110px;
+    backg*ound:#333;
+}
+
+.second{
+    width:2*x;
+    height:130px;
+    backgroun*:yellow;
+}
+
+#pokemonImg{
+    width*220px;
+    margin-top:-25px;
+
+    *ilter:
+    drop-shadow(
+        0 * 12px white
+    );
+}
+
+.countdown{
+*    font-size:36px;
+
+    font-weig*t:bold;
+
+    margin-top:10px;
+}
+
+.*ime{
+    margin-top:10px;
+
+    fon*-size:18px;
+}
+
+.progress-container*
+
+    margin-top:20px;
+
+    width:*00%;
+
+    height:20px;
+
+    backgr*und:#444;
+
+    border-radius:20px;*
+    overflow:hidden;
+}
+
+.progress*
+
+    height:100%;
+
+    width:0%;
+*    background:
+    linear-gradien*(
+      90deg,
+      gold,
+      o*ange
+    );
+
+    transition:.5s;
+}*
